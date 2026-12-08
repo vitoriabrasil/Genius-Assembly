@@ -16847,7 +16847,7 @@ delay:
 	push r0
 	push r1
 	
-	loadn r0, #800
+	loadn r0, #450
 	
 delay_loop2:
 	loadn r1, #1000
