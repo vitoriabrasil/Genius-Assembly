@@ -16436,9 +16436,6 @@ main:
     loadn r0, #1
     store fase, r0
 
-    ;loadn r1, #4
-    ;store semente, r1
-
 	loadn r5, #0
 
     call print_TelaInicial
