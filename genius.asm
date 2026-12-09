@@ -16226,13 +16226,13 @@ pontuacao : var #1200
   static pontuacao + #1017, #65
   static pontuacao + #1018, #78
   static pontuacao + #1019, #127
-  static pontuacao + #1020, #83
-  static pontuacao + #1021, #65
-  static pontuacao + #1022, #78
-  static pontuacao + #1023, #84
-  static pontuacao + #1024, #79
-  static pontuacao + #1025, #83
-  static pontuacao + #1026, #127
+  static pontuacao + #1020, #80
+  static pontuacao + #1021, #69
+  static pontuacao + #1022, #82
+  static pontuacao + #1023, #69
+  static pontuacao + #1024, #73
+  static pontuacao + #1025, #82
+  static pontuacao + #1026, #65
   static pontuacao + #1027, #127
   static pontuacao + #1028, #127
   static pontuacao + #1029, #127
