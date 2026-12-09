@@ -19,7 +19,7 @@ O objetivo é acertar a maior quantidade de sequências de cores, em um total de
 # 🎥 Gameplay
 https://drive.google.com/file/d/11s_5W1tTVxF7rlaLt_74S0XHHXmLVWiR/view?usp=sharing
 
-# Vídeo Apresentação
+# 🎥 Vídeo Apresentação
 https://drive.google.com/file/d/1vgIg-vupnywWT9hNHYwi2N24tsSLeBZp/view?usp=sharing
 
 # ⚙ Como Executar
