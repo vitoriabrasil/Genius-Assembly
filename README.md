@@ -28,8 +28,6 @@ https://drive.google.com/file/d/1vgIg-vupnywWT9hNHYwi2N24tsSLeBZp/view?usp=shari
 
 # 🖥 Processador
 
-# 🎞 Demonstração do funcionamento
-
 
 # 👨‍💻 Autores
 - Helena Domingues Perusso
